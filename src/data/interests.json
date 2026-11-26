@@ -1,0 +1,8 @@
+[
+  { "id": "brand-partnership", "title": "Brand Partnership", "description": "Co-create campaigns that put your brand in front of the right audience.", "icon": "handshake" },
+  { "id": "content-collaboration", "title": "Content Collaboration", "description": "Produce platform-native content together, from scripts to final cut.", "icon": "content" },
+  { "id": "creative-project", "title": "Creative Project", "description": "Bring a one-off idea to life with our strategists and designers.", "icon": "spark" },
+  { "id": "event-activation", "title": "Event & Activation", "description": "Design live moments and launches that people want to share.", "icon": "event" },
+  { "id": "creator-collaboration", "title": "Creator Collaboration", "description": "Team up with creators who share your values and audience.", "icon": "creator" },
+  { "id": "social-impact", "title": "Social Impact", "description": "Partner on causes that create positive change in communities.", "icon": "heart" }
+]

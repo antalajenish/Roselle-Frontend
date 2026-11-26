@@ -1,0 +1,7 @@
+[
+  { "id": "t1", "name": "John Li", "role": "Lifestyle blogger", "avatar": "/images/t-1.png", "quote": "The Creator innovative ideas, strategic approach, and outstanding results have left a lasting impression on me as a blogger, making them a standout in the creative industry." },
+  { "id": "t2", "name": "Amanda Steen", "role": "YouTube creator", "avatar": "/images/t-2.png", "quote": "The Creator innovative ideas, strategic approach, and outstanding results have left a lasting impression on me as a blogger, making them a standout in the creative industry." },
+  { "id": "t3", "name": "Nicholas Love", "role": "Podcast host", "avatar": "/images/t-3.png", "quote": "The Creator innovative ideas, strategic approach, and outstanding results have left a lasting impression on me as a blogger, making them a standout in the creative industry." },
+  { "id": "t4", "name": "Priya Raman", "role": "Brand founder", "avatar": "/images/avatar-2.png", "quote": "From the first workshop to launch day, Rosélle felt like part of our team. Our channel doubled in six months and the content finally sounds like us." },
+  { "id": "t5", "name": "Marcus Hale", "role": "Tech reviewer", "avatar": "/images/avatar-1.png", "quote": "They understood my audience better than I did. The research phase alone changed how I plan every video, and the results speak for themselves." }
+]
